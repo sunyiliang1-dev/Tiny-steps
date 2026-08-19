@@ -1,0 +1,10 @@
+{
+  "name":"Tiny Steps",
+  "short_name":"Tiny Steps",
+  "start_url":"./",
+  "display":"standalone",
+  "background_color":"#f7f4ee",
+  "theme_color":"#f6f1e8",
+  "description":"Evidence-informed short play ideas for toddlers.",
+  "icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
